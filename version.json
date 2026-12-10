@@ -1,7 +1,7 @@
 {
-  "version": "1.0.58",
-  "apk": "https://ghfast.top/https://github.com/20211109/Video-station-release/releases/download/v1.0.58/VideoStation-v1.0.58.apk",
-  "apkMirror": "https://gh-proxy.com/https://github.com/20211109/Video-station-release/releases/download/v1.0.58/VideoStation-v1.0.58.apk",
-  "apkGithub": "https://github.com/20211109/Video-station-release/releases/download/v1.0.58/VideoStation-v1.0.58.apk",
-  "notes": "GitHub Actions 自动构建 v1.0.58"
+  "version": "1.0.59",
+  "apk": "https://ghfast.top/https://github.com/20211109/Video-station-release/releases/download/v1.0.59/VideoStation-v1.0.59.apk",
+  "apkMirror": "https://gh-proxy.com/https://github.com/20211109/Video-station-release/releases/download/v1.0.59/VideoStation-v1.0.59.apk",
+  "apkGithub": "https://github.com/20211109/Video-station-release/releases/download/v1.0.59/VideoStation-v1.0.59.apk",
+  "notes": "GitHub Actions 自动构建 v1.0.59"
 }
